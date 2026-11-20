@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: lightsaber slash -->
+  <PJ_SaberCut.label>lightsaber slash</PJ_SaberCut.label>
+  
+  <!-- EN: lightsaber stab -->
+  <PJ_SaberStab.label>lightsaber stab</PJ_SaberStab.label>
+  
+</LanguageData>

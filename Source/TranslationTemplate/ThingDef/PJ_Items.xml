@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: adegan crystal (green) -->
+  <PJ_AdeganCrystal.label>adegan crystal (green)</PJ_AdeganCrystal.label>
+  <!-- EN: A rare force-reactive crystal, said to make one of the best crystals for a lightsaber focus. -->
+  <PJ_AdeganCrystal.description>A rare force-reactive crystal, said to make one of the best crystals for a lightsaber focus.</PJ_AdeganCrystal.description>
+  
+  <!-- EN: ankarres sapphire (dk blue) -->
+  <PJ_AnkSapphire.label>ankarres sapphire (dk blue)</PJ_AnkSapphire.label>
+  <!-- EN: Ankarres sapphires have legendary healing properties. This one is tuned to make a powerful deep-blue lightsaber blade when used as a focus. -->
+  <PJ_AnkSapphire.description>Ankarres sapphires have legendary healing properties. This one is tuned to make a powerful deep-blue lightsaber blade when used as a focus.</PJ_AnkSapphire.description>
+  
+  <!-- EN: barab ore ingot (orange) -->
+  <PJ_BarabIngot.label>barab ore ingot (orange)</PJ_BarabIngot.label>
+  <!-- EN: The constant infusion of radiation from Barab I's surface into these crystalline "ingots" causes a Barab ingot focused lightsaber to produce a blade that burned like fire, even causing the target of the blade to catch fire. -->
+  <PJ_BarabIngot.description>The constant infusion of radiation from Barab I's surface into these crystalline "ingots" causes a Barab ingot focused lightsaber to produce a blade that burned like fire, even causing the target of the blade to catch fire.</PJ_BarabIngot.description>
+  
+  <!-- EN: krayt dragon pearl (black) -->
+  <PJ_BlackPearl.label>krayt dragon pearl (black)</PJ_BlackPearl.label>
+  <!-- EN: Krayt pearls were harvested from the final gizzard chamber of the greater Krayt dragons. No small feat, yet it takes even more skill to prepare them for use as a lightsaber focus.\nThe resulting blade is monstrously powerful. -->
+  <PJ_BlackPearl.description>Krayt pearls were harvested from the final gizzard chamber of the greater Krayt dragons. No small feat, yet it takes even more skill to prepare them for use as a lightsaber focus.
+The resulting blade is monstrously powerful.</PJ_BlackPearl.description>
+  
+  <!-- EN: damind crystal (lt azure) -->
+  <PJ_DamindCrystal.label>damind crystal (lt azure)</PJ_DamindCrystal.label>
+  <!-- EN: When set in a lightsaber, a Damind crystal produces a very slightly wider beam, making it easier to deflect ranged weapon fire. It is said that the Sith once favored these. -->
+  <PJ_DamindCrystal.description>When set in a lightsaber, a Damind crystal produces a very slightly wider beam, making it easier to deflect ranged weapon fire. It is said that the Sith once favored these.</PJ_DamindCrystal.description>
+  
+  <!-- EN: dragite crystal (lt purple) -->
+  <PJ_DragiteCrystal.label>dragite crystal (lt purple)</PJ_DragiteCrystal.label>
+  <!-- EN: A crystal often harvested for use as a power source, if used as a lightsaber focus, the beam resonates, causing sonic damage. -->
+  <PJ_DragiteCrystal.description>A crystal often harvested for use as a power source, if used as a lightsaber focus, the beam resonates, causing sonic damage.</PJ_DragiteCrystal.description>
+  
+  <!-- EN: eralam crystal (silver) -->
+  <PJ_EralamCrystal.label>eralam crystal (silver)</PJ_EralamCrystal.label>
+  <!-- EN: A rare crystal, envied for it's clarity and purity. It produces a shining silver beam of great power. -->
+  <PJ_EralamCrystal.description>A rare crystal, envied for it's clarity and purity. It produces a shining silver beam of great power.</PJ_EralamCrystal.description>
+  
+  <!-- EN: firkrann crystal (silver) -->
+  <PJ_FirkrannCrystal.label>firkrann crystal (silver)</PJ_FirkrannCrystal.label>
+  <!-- EN: Firkrann are heavy crystals with strange piezoelectric properties. This unique crystal type converts part of the saber's plasma energy into an electric charge. This effect can inflict devastating damage, especially to mechanoids. -->
+  <PJ_FirkrannCrystal.description>Firkrann are heavy crystals with strange piezoelectric properties. This unique crystal type converts part of the saber's plasma energy into an electric charge. This effect can inflict devastating damage, especially to mechanoids.</PJ_FirkrannCrystal.description>
+  
+  <!-- EN: hurrikaine crystal (indigo purple) -->
+  <PJ_HurCrystal.label>hurrikaine crystal (indigo purple)</PJ_HurCrystal.label>
+  <!-- EN: A deep Indigo purple crystal, admired for it's unparalleled beauty. It makes an exceptional lightsaber focus, rending through an enemy's defenses. -->
+  <PJ_HurCrystal.description>A deep Indigo purple crystal, admired for it's unparalleled beauty. It makes an exceptional lightsaber focus, rending through an enemy's defenses.</PJ_HurCrystal.description>
+  
+  <!-- EN: kaiburr crystal (red-orange) -->
+  <PJ_KaiburrCrystal.label>kaiburr crystal (red-orange)</PJ_KaiburrCrystal.label>
+  <!-- EN: The legendary Kaiburr crystal, from which the kyber take their name. One of the most powerful crystals that can be used for a lightsaber focus. -->
+  <PJ_KaiburrCrystal.description>The legendary Kaiburr crystal, from which the kyber take their name. One of the most powerful crystals that can be used for a lightsaber focus.</PJ_KaiburrCrystal.description>
+  
+  <!-- EN: color crystal (green) -->
+  <PJ_KyberCrystal.label>color crystal (green)</PJ_KyberCrystal.label>
+  <!-- EN: A basic colored focusing crystal for a lightsaber. -->
+  <PJ_KyberCrystal.description>A basic colored focusing crystal for a lightsaber.</PJ_KyberCrystal.description>
+  
+  <!-- EN: color crystal (azure) -->
+  <PJ_KyberCrystalAzure.label>color crystal (azure)</PJ_KyberCrystalAzure.label>
+  <!-- EN: A basic colored focusing crystal for a lightsaber. -->
+  <PJ_KyberCrystalAzure.description>A basic colored focusing crystal for a lightsaber.</PJ_KyberCrystalAzure.description>
+  
+  <!-- EN: color crystal (blue) -->
+  <PJ_KyberCrystalBlue.label>color crystal (blue)</PJ_KyberCrystalBlue.label>
+  <!-- EN: A basic colored focusing crystal for a lightsaber. -->
+  <PJ_KyberCrystalBlue.description>A basic colored focusing crystal for a lightsaber.</PJ_KyberCrystalBlue.description>
+  
+  <!-- EN: color crystal (cyan) -->
+  <PJ_KyberCrystalCyan.label>color crystal (cyan)</PJ_KyberCrystalCyan.label>
+  <!-- EN: A basic colored focusing crystal for a lightsaber. -->
+  <PJ_KyberCrystalCyan.description>A basic colored focusing crystal for a lightsaber.</PJ_KyberCrystalCyan.description>
+  
+  <!-- EN: color crystal (purple) -->
+  <PJ_KyberCrystalPurple.label>color crystal (purple)</PJ_KyberCrystalPurple.label>
+  <!-- EN: A basic colored focusing crystal for a lightsaber. -->
+  <PJ_KyberCrystalPurple.description>A basic colored focusing crystal for a lightsaber.</PJ_KyberCrystalPurple.description>
+  
+  <!-- EN: synthetic crystal (red) -->
+  <PJ_KyberCrystalRed.label>synthetic crystal (red)</PJ_KyberCrystalRed.label>
+  <!-- EN: This synthesized crystal has been further enhanced, giving it a slightly more powerful blade and it's trademark red hue. Synthetic crystals like this are often favored by the Sith. -->
+  <PJ_KyberCrystalRed.description>This synthesized crystal has been further enhanced, giving it a slightly more powerful blade and it's trademark red hue. Synthetic crystals like this are often favored by the Sith.</PJ_KyberCrystalRed.description>
+  
+  <!-- EN: color crystal (yellow) -->
+  <PJ_KyberCrystalYellow.label>color crystal (yellow)</PJ_KyberCrystalYellow.label>
+  <!-- EN: A basic colored focusing crystal for a lightsaber. -->
+  <PJ_KyberCrystalYellow.description>A basic colored focusing crystal for a lightsaber.</PJ_KyberCrystalYellow.description>
+  
+  <!-- EN: pontite crystal (ice blue) -->
+  <PJ_PontiteCrystal.label>pontite crystal (ice blue)</PJ_PontiteCrystal.label>
+  <!-- EN: Pontite crystals imbue their blade with an endothermic effect, absorbing heat and giving the resulting blade a cold damage type. -->
+  <PJ_PontiteCrystal.description>Pontite crystals imbue their blade with an endothermic effect, absorbing heat and giving the resulting blade a cold damage type.</PJ_PontiteCrystal.description>
+  
+  <!-- EN: rubat crystal (bronze) -->
+  <PJ_RubatCrystal.label>rubat crystal (bronze)</PJ_RubatCrystal.label>
+  <!-- EN: Rubat crystals are often used in the construction of lightsabers when they can be found. They produce a sharper defined blade that quickens striking ability. -->
+  <PJ_RubatCrystal.description>Rubat crystals are often used in the construction of lightsabers when they can be found. They produce a sharper defined blade that quickens striking ability.</PJ_RubatCrystal.description>
+  
+  <!-- EN: ultima pearl (pale) -->
+  <PJ_UltimaPearl.label>ultima pearl (pale)</PJ_UltimaPearl.label>
+  <!-- EN: Uncommon pearls harvested from a deep ocean world, it takes considerable skill to prepare them for use as a lightsaber focus, but the results are unquestionable. -->
+  <PJ_UltimaPearl.description>Uncommon pearls harvested from a deep ocean world, it takes considerable skill to prepare them for use as a lightsaber focus, but the results are unquestionable.</PJ_UltimaPearl.description>
+  
+</LanguageData>

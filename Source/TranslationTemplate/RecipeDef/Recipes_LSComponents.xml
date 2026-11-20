@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: craft lightsaber casing -->
+  <PJ_MakeSaberCase.label>craft lightsaber casing</PJ_MakeSaberCase.label>
+  <!-- EN: Craft the outer casing for a Lightsaber. -->
+  <PJ_MakeSaberCase.description>Craft the outer casing for a Lightsaber.</PJ_MakeSaberCase.description>
+  <!-- EN: Crafting lightsaber hilt casing. -->
+  <PJ_MakeSaberCase.jobString>Crafting lightsaber hilt casing.</PJ_MakeSaberCase.jobString>
+  
+  <!-- EN: craft lightsaber internals -->
+  <PJ_MakeSaberInternal.label>craft lightsaber internals</PJ_MakeSaberInternal.label>
+  <!-- EN: Craft the critical internals of a Lightsaber. -->
+  <PJ_MakeSaberInternal.description>Craft the critical internals of a Lightsaber.</PJ_MakeSaberInternal.description>
+  <!-- EN: Aligning crystal matrix... -->
+  <PJ_MakeSaberInternal.jobString>Aligning crystal matrix...</PJ_MakeSaberInternal.jobString>
+  
+</LanguageData>
