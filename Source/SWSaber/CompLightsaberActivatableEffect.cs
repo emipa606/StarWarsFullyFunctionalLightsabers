@@ -1,18 +1,16 @@
-﻿using CompSlotLoadable;
-using RimWorld;
+﻿using RimWorld;
 using Verse;
 
 namespace SWSaber;
 
-public class CompLightsaberActivatableEffect : CompActivatableEffect.CompActivatableEffect
+public class CompLightsaberActivatableEffect : CompActivatableEffect
 {
     private SaberGlow Glower;
 
     public override Graphic PostGraphicEffects(Graphic graphic)
     {
         if (graphic == null || graphic.Shader == null ||
-            parent.AllComps.FirstOrDefault(x => x is CompSlotLoadable.CompSlotLoadable) is
-                not CompSlotLoadable.CompSlotLoadable comp ||
+            parent.AllComps.FirstOrDefault(x => x is CompSlotLoadable) is not CompSlotLoadable comp ||
             comp.Slots.FirstOrDefault(x =>
                 ((SlotLoadableDef)x.def).doesChangeColor) is not { } colorSlot ||
             colorSlot.SlotOccupant?.TryGetComp<CompSlottedBonus>() is not { } slotBonus)
@@ -31,10 +29,10 @@ public class CompLightsaberActivatableEffect : CompActivatableEffect.CompActivat
             return false;
         }
 
-        var comp = parent.AllComps.FirstOrDefault(x => x is CompSlotLoadable.CompSlotLoadable);
+        var comp = parent.AllComps.FirstOrDefault(x => x is CompSlotLoadable);
         if (comp != null)
         {
-            var compSlotLoadable = comp as CompSlotLoadable.CompSlotLoadable;
+            var compSlotLoadable = comp as CompSlotLoadable;
             var colorSlot =
                 compSlotLoadable?.Slots.FirstOrDefault(x => ((SlotLoadableDef)x.def).doesChangeColor);
             if (colorSlot?.SlotOccupant != null)
@@ -67,7 +65,7 @@ public class CompLightsaberActivatableEffect : CompActivatableEffect.CompActivat
             compClass = typeof(SaberGlow),
             glowRadius = 5f,
             glowColor = ColorIntUtility.AsColorInt(
-                parent.TryGetComp<CompSlotLoadable.CompSlotLoadable>()?.Slots
+                parent.TryGetComp<CompSlotLoadable>()?.Slots
                     .FirstOrDefault(x => ((SlotLoadableDef)x.def).doesChangeColor)?.SlotOccupant
                     ?.TryGetComp<CompSlottedBonus>()?.Props.color ?? ColorLibrary.Violet),
             overlightRadius = 5f
@@ -78,14 +76,6 @@ public class CompLightsaberActivatableEffect : CompActivatableEffect.CompActivat
     public override void Deactivate()
     {
         base.Deactivate();
-
-        try
-        {
-            Glower.Active = false;
-        }
-        catch
-        {
-            // ignored
-        }
+        Glower?.Active = false;
     }
 }

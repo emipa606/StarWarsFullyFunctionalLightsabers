@@ -1,6 +1,4 @@
-﻿using CompSlotLoadable;
-
-namespace SWSaber;
+﻿namespace SWSaber;
 
 public class CompProperties_CrystalSlotLoadable : CompProperties_SlotLoadable
 {

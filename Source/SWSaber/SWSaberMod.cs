@@ -15,11 +15,6 @@ internal class SWSaberMod : Mod
     private static string currentVersion;
 
     /// <summary>
-    ///     The private settings
-    /// </summary>
-    private SWSaberSettings settings;
-
-    /// <summary>
     ///     Constructor
     /// </summary>
     /// <param name="content"></param>
@@ -36,9 +31,9 @@ internal class SWSaberMod : Mod
     {
         get
         {
-            settings ??= GetSettings<SWSaberSettings>();
+            field ??= GetSettings<SWSaberSettings>();
 
-            return settings;
+            return field;
         }
     }
 

@@ -1,14 +1,11 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: Lightsaber Casing -->
   <PJ_SaberCasing.label>Lightsaber Casing</PJ_SaberCasing.label>
   <!-- EN: A shielded outer housing for a lightsaber. Contains several components, including activator switch and blade adjustment controls. -->
   <PJ_SaberCasing.description>A shielded outer housing for a lightsaber. Contains several components, including activator switch and blade adjustment controls.</PJ_SaberCasing.description>
-  
   <!-- EN: Lightsaber Internal Components -->
   <PJ_SaberInternal.label>Lightsaber Internal Components</PJ_SaberInternal.label>
   <!-- EN: Internal components for a Lightsaber, including a diatium power cell, crystal energy chamber, and focusing crystal array. -->
   <PJ_SaberInternal.description>Internal components for a Lightsaber, including a diatium power cell, crystal energy chamber, and focusing crystal array.</PJ_SaberInternal.description>
-  
 </LanguageData>

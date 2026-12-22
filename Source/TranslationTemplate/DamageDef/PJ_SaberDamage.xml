@@ -1,29 +1,23 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: Saber radburn -->
   <PJ_BarabDam.label>Saber radburn</PJ_BarabDam.label>
   <!-- EN: {0} died from lightsaber wounds. -->
   <PJ_BarabDam.deathMessage>{0} died from lightsaber wounds.</PJ_BarabDam.deathMessage>
-  
   <!-- EN: Shock burn -->
   <PJ_FirkDam.label>Shock burn</PJ_FirkDam.label>
   <!-- EN: {0} died from charged lightsaber wounds. -->
   <PJ_FirkDam.deathMessage>{0} died from charged lightsaber wounds.</PJ_FirkDam.deathMessage>
-  
   <!-- EN: Saber frost -->
   <PJ_PontiteDam.label>Saber frost</PJ_PontiteDam.label>
   <!-- EN: {0} died from freezing lightsaber wounds. -->
   <PJ_PontiteDam.deathMessage>{0} died from freezing lightsaber wounds.</PJ_PontiteDam.deathMessage>
-  
   <!-- EN: saber -->
   <PJ_Saber.label>saber</PJ_Saber.label>
   <!-- EN: {0} has been cut to death. -->
   <PJ_Saber.deathMessage>{0} has been cut to death.</PJ_Saber.deathMessage>
-  
   <!-- EN: Sonic damage -->
   <PJ_SonicDam.label>Sonic damage</PJ_SonicDam.label>
   <!-- EN: {0} has died from sonic fractures. -->
   <PJ_SonicDam.deathMessage>{0} has died from sonic fractures.</PJ_SonicDam.deathMessage>
-  
 </LanguageData>

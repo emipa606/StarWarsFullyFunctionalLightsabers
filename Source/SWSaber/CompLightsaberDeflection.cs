@@ -4,7 +4,7 @@ using Verse;
 
 namespace SWSaber;
 
-public class CompLightsaberDeflection : CompDeflector.CompDeflector
+public class CompLightsaberDeflection : CompDeflector
 {
     private const int DefenseMeleeBlockChance = 15;
     private readonly FloatRange reflectionReturnChance = new(0.15f, 0.25f);
@@ -70,8 +70,8 @@ public class CompLightsaberDeflection : CompDeflector.CompDeflector
             return false;
         }
 
-        var modifier = (int)AccessTools.Method(forceUser.GetType(), "ForceSkillLevel")
-            .Invoke(forceUser, ["PJ_LightsaberDefense"]);
+        var modifier = (int)(AccessTools.Method(forceUser.GetType(), "ForceSkillLevel")
+            .Invoke(forceUser, ["PJ_LightsaberDefense"]) ?? 0);
         var blockChance = 0;
         if (modifier <= 0)
         {

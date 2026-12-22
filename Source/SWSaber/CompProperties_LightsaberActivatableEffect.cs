@@ -1,6 +1,4 @@
-﻿using CompActivatableEffect;
-
-namespace SWSaber;
+﻿namespace SWSaber;
 
 public class CompProperties_LightsaberActivatableEffect : CompProperties_ActivatableEffect
 {

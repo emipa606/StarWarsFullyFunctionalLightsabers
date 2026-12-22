@@ -1,39 +1,68 @@
-# GitHub Copilot Instructions for "Star Wars - Fully Functional Lightsabers (Continued)"
+# GitHub Copilot Instructions for Star Wars - Fully Functional Lightsabers (Continued)
 
 ## Mod Overview and Purpose
 
-The "Star Wars - Fully Functional Lightsabers (Continued)" mod for RimWorld introduces highly detailed and interactive lightsabers that players can construct, activate, and utilize within the game. Originally developed by Jecrell and Xen, and with assistance from Jedi Master Ailan, this mod allows players to immerse themselves in the Star Wars universe by wielding iconic lightsabers, complete with sound effects and special functionalities such as bullet deflection.
-
-Please note, this mod is no longer actively updated by the original authors, but permission is granted to all modders to remix, recreate, and reuse the content.
+**Mod Name:** Star Wars - Fully Functional Lightsabers (Continued)  
+**Description:** This mod is an update of Jecrell and Xens' original Star Wars mod for RimWorld. It adds constructable full-SFX lightsabers that can activate, load crystals, and deflect bullets. The mod now requires Jecstools for RimWorld 1.7 and has been discontinued, allowing others to remix, recreate, and reuse its assets.
 
 ## Key Features and Systems
 
-- **Constructable Lightsabers**: Players can build lightsabers at the component assembly bench using a specific recipe that includes lightsaber casing and internals.
-- **Crystal Integration**: Lightsabers can be customized with crystals, which can be refined or found as rare drops.
-- **Deflection Mechanics**: Lightsabers include systems to deflect and reflect bullets using specialized components.
-- **Activatable Effects**: Includes visual and sound effects that play when the lightsaber is activated.
-- **Oversized Weapons**: The mod supports oversized weapon handling through dedicated components.
+- **Constructable Lightsabers:** Players can construct lightsabers at the component assembly bench.
+- **Crystal Loading:** Crystals can be refined from rocks at the electric smelter and loaded into lightsabers.
+- **Deflection and Reflection:** Lightsabers can deflect and reflect bullets, adding a unique combat mechanic.
+- **Activatable Effects:** Visual effects and sounds are included when lightsabers are activated.
 
 ## Coding Patterns and Conventions
 
-- **Component-Based Architecture**: The mod heavily uses a component-based approach to add functionality to lightsabers, making it easy to extend or modify.
-- **Class Naming Conventions**: Classes are prefixed with `Comp` or `CompProperties` to indicate their association with specific components.
-- **Internal Mod Structure**: The mod is organized into classes for different functionalities like `CompLightsaberActivatableEffect`, `CompCrystalSlotLoadable`, and `CompLightsaberDeflection`.
+- **Component-Based Design:** The mod uses RimWorld's component system to add functionality to lightsabers, such as activatable effects and crystal slots.
+- **Harmony Patching:** The mod uses Harmony patches to modify existing RimWorld behavior, ensuring compatibility and adding new features.
+- **XML Integration:** XML files are used to define new game elements such as damage definitions, stats, and thing definitions.
 
 ## XML Integration
 
-XML is used extensively to define the recipes, items, and interactions within the RimWorld environment. For example, the construction materials for a lightsaber are defined in XML files, adhering to RimWorld's modding structure. This allows for seamless integration and modification by other modders.
+The mod includes several XML files located in the `Defs` directory. These files define new game elements such as:
+
+- **DamageDefs/PJ_SaberDamage.xml:** Defines damage and hediff related to lightsaber combat.
+- **Stats_Weapons_Melee.xml:** Adds stats and damage armor categories for melee weapons.
+- **ThingDefs_Items/Items_Unfinished.xml:** Defines unfinished lightsaber components.
+- **ThingDefs_Items/PJ_Categories.xml:** Defines new thing categories.
+- **ThingDefs_Items/PJ_Items_LSComponents.xml:** Defines lightsaber components.
 
 ## Harmony Patching
 
-Harmony is used for runtime method patching to enhance or modify existing game functions:
-- **Patch Example**: Patches are usually placed in `HarmonyPatches.cs`, and the `Harmony` prefix is used to denote these patches.
-- **Use Cases**: Custom logic and features are integrated into the game using Harmony, ensuring compatibility and future-proofing for game updates.
+Harmony patches are used extensively in this mod to:
+
+- Modify the behavior of existing methods to support lightsaber functionality.
+- Add new functionality to existing classes without modifying their original code.
 
 ## Suggestions for Copilot
 
-- **Suggest Common C# Patterns**: Recommend common C# coding practices, like using `using` statements for disposing objects.
-- **Recommend XML Snippets**: Provide XML snippets for quickly defining new lightsaber components or recipes.
-- **Suggest Harmony Patches**: Include templates for creating new Harmony patches or modifying existing ones.
+- **Component Templates:** Create templates for common components like `CompCrystalSlotLoadable` and `CompLightsaberActivatableEffect` to speed up development.
+- **XML Snippets:** Provide snippets for common XML elements used in the mod, such as `DamageDef` and `ThingDef`.
+- **Harmony Patch Examples:** Include examples of Harmony patches used in the mod to demonstrate how to modify existing behavior.
 
-This mod is a rich resource for modders looking to create advanced weaponry or similar interactive systems in RimWorld. Feel free to explore and expand upon these foundations. May your creations be imbued with the essence of the Force!
+## Project Solution Guidelines
+- Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
+- Use these in-solution XML files as the primary files for reference and modification.
+- The `.github/copilot-instructions.md` file is included in the solution under the `.github` solution folder, so it should be read/modified from within the solution instead of using paths outside the solution. Update this file once only, as it and the parent-path solution reference point to the same file in this workspace.
+- When making functional changes in this mod, ensure the documented features stay in sync with implementation; use the in-solution `.github` copy as the primary file.
+- In the solution is also a project called Assembly-CSharp, containing a read-only version of the decompiled game source, for reference and debugging purposes.
+- For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
+
+
+## Temporary files
+
+- Do not create temporary files, build output, test artifacts, or Copilot session
+  folders inside the mod root.
+- Store temporary artifacts under `%USERPROFILE%\CopilotTemp\[modname]`.
+- Direct build and test output there as well, without changing project settings.
+- Clean up task-specific temporary artifacts when finished.
+
+## Hard rules (must follow)
+- Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
+- Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- Use SonarQubeMCP to query SonarQube issues and quality gates for this project before addressing SonarQube findings.
+- Use RimworldMCP to inspect RimWorld logs, exceptions, loaded mods, and game definitions when relevant.
+- Use ModIssuesMCP's `get_mod_issues` tool to retrieve this mod's Trello issues when requested. Pass the absolute mod root containing `About\About.xml` as `mod_path`, not the `Source` folder; if unsure, ask the user. Check the freshness metadata; cached issues may not be current.
+- MCP tools may require enabling or approval in Visual Studio. Report unavailable tools or errors rather than guessing results.
+

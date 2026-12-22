@@ -1,12 +1,11 @@
-﻿using CompSlotLoadable;
-using RimWorld;
+﻿using RimWorld;
 using Verse;
 
 namespace SWSaber;
 
-public class CompCrystalSlotLoadable : CompSlotLoadable.CompSlotLoadable
+public class CompCrystalSlotLoadable : CompSlotLoadable
 {
-    public override void TryEmptySlot(SlotLoadable slot)
+    protected override void TryEmptySlot(SlotLoadable slot)
     {
         if (parent is not { } compOwner)
         {

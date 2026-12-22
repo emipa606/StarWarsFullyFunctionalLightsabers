@@ -1,9 +1,7 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: improvised turret bullet -->
   <PJ_BulletDeflected.label>improvised turret bullet</PJ_BulletDeflected.label>
-  
   <!-- EN: lightsaber (Ahsoka Tano) -->
   <SWSaber_Ahsokasaber.label>lightsaber (Ahsoka Tano)</SWSaber_Ahsokasaber.label>
   <!-- EN: An elegant weapon, from a more civilized age - or so it is claimed.\n A design used by a famous Jedi of the past. -->
@@ -15,7 +13,6 @@
   <SWSaber_Ahsokasaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_Ahsokasaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Ahsokasaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Ahsokasaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (Darksaber) -->
   <SWSaber_Darksaber.label>lightsaber (Darksaber)</SWSaber_Darksaber.label>
   <!-- EN: An elegant weapon, from a more civilized age - or so it is claimed.\n A design based off the legendary Mandalorian Darksaber. -->
@@ -27,7 +24,6 @@
   <SWSaber_Darksaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_Darksaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Darksaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Darksaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (curved hilt) -->
   <SWSaber_DookuSaber.label>lightsaber (curved hilt)</SWSaber_DookuSaber.label>
   <!-- EN: An elegant weapon, for a more civilized age. The iconic weapon and badge of office for force users.\nThis hilt is curved, allowing for an altered angle of attack that can be difficult to defend against. -->
@@ -39,7 +35,6 @@ This hilt is curved, allowing for an altered angle of attack that can be difficu
   <SWSaber_DookuSaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_DookuSaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_DookuSaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_DookuSaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (double) -->
   <SWSaber_Doublesaber.label>lightsaber (double)</SWSaber_Doublesaber.label>
   <!-- EN: An elegant weapon, from a more civilized age.\nThis hilt boasts a second emitter, making it an exotic double-bladed saber. -->
@@ -51,7 +46,6 @@ This hilt boasts a second emitter, making it an exotic double-bladed saber.</SWS
   <SWSaber_Doublesaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_Doublesaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Doublesaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Doublesaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (electrum hilt) -->
   <SWSaber_ElectrumSaber.label>lightsaber (electrum hilt)</SWSaber_ElectrumSaber.label>
   <!-- EN: An elegant weapon, for a more civilized age. The iconic weapon and badge of office for force users.\nThis version looks like it was designed for a person of high office. -->
@@ -63,7 +57,6 @@ This version looks like it was designed for a person of high office.</SWSaber_El
   <SWSaber_ElectrumSaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_ElectrumSaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_ElectrumSaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_ElectrumSaber.tools.lightsaberedge.label>
-  
   <!-- EN: double lightsaber (Inquisitor) -->
   <SWSaber_Inquis.label>double lightsaber (Inquisitor)</SWSaber_Inquis.label>
   <!-- EN: An elegant weapon, from a more civilized age - or so it is claimed.\n A design used by the Emperor's secret Jedi hunters. -->
@@ -75,7 +68,6 @@ This version looks like it was designed for a person of high office.</SWSaber_El
   <SWSaber_Inquis.tools.lightsabertip.label>lightsaber-tip</SWSaber_Inquis.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Inquis.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Inquis.tools.lightsaberedge.label>
-  
   <!-- EN: Honor Guard Saberstaff -->
   <SWSaber_JGuard.label>Honor Guard Saberstaff</SWSaber_JGuard.label>
   <!-- EN: This type of double-bladed saber was wielded by elite Jedi guards, such as those guarding the Council's chambers. -->
@@ -86,7 +78,6 @@ This version looks like it was designed for a person of high office.</SWSaber_El
   <SWSaber_JGuard.tools.lightsaberpoint.label>lightsaber-point</SWSaber_JGuard.tools.lightsaberpoint.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_JGuard.tools.lightsaberedge.label>lightsaber-edge</SWSaber_JGuard.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (cross hilt) -->
   <SWSaber_KyloSaber.label>lightsaber (cross hilt)</SWSaber_KyloSaber.label>
   <!-- EN: An elegant weapon, for a more civilized age. The iconic weapon and badge of office for force users.\nThis one looks like it uses a cracked primary crystal. -->
@@ -98,7 +89,6 @@ This one looks like it uses a cracked primary crystal.</SWSaber_KyloSaber.descri
   <SWSaber_KyloSaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_KyloSaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_KyloSaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_KyloSaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (prototype) -->
   <SWSaber_Lightsaber.label>lightsaber (prototype)</SWSaber_Lightsaber.label>
   <!-- EN: An elegant weapon, from a more civilized age - or so it is claimed.\n A basic, simple lightsaber design. -->
@@ -110,7 +100,6 @@ This one looks like it uses a cracked primary crystal.</SWSaber_KyloSaber.descri
   <SWSaber_Lightsaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_Lightsaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Lightsaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Lightsaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (Mace Windu) -->
   <SWSaber_MaceSaber.label>lightsaber (Mace Windu)</SWSaber_MaceSaber.label>
   <!-- EN: An elegant weapon, for a more civilized age. The iconic weapon and badge of office for force users.\nThis version was wielded by a mushroom-cloud-layin-mutha'f****, Mutha'f****. -->
@@ -122,7 +111,6 @@ This version was wielded by a mushroom-cloud-layin-mutha'f****, Mutha'f****.</SW
   <SWSaber_MaceSaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_MaceSaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_MaceSaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_MaceSaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (old style hilt) -->
   <SWSaber_ObiSaber.label>lightsaber (old style hilt)</SWSaber_ObiSaber.label>
   <!-- EN: An elegant weapon, for a more civilized age. The iconic weapon and badge of office for force users.\nThis is a classical hilt... very familiar in fact... -->
@@ -134,7 +122,6 @@ This is a classical hilt... very familiar in fact...</SWSaber_ObiSaber.descripti
   <SWSaber_ObiSaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_ObiSaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_ObiSaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_ObiSaber.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (Qui-Gon Jinn) -->
   <SWSaber_Quigon.label>lightsaber (Qui-Gon Jinn)</SWSaber_Quigon.label>
   <!-- EN: An elegant weapon, from a more civilized age - or so it is claimed.\n This design was used by a legendary Jedi master. -->
@@ -146,7 +133,6 @@ This is a classical hilt... very familiar in fact...</SWSaber_ObiSaber.descripti
   <SWSaber_Quigon.tools.lightsaberpoint.label>lightsaber-point</SWSaber_Quigon.tools.lightsaberpoint.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Quigon.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Quigon.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber pike -->
   <SWSaber_SaberPike.label>lightsaber pike</SWSaber_SaberPike.label>
   <!-- EN: An elegant weapon, for a more civilized age. The iconic weapon and badge of office for force users.\nThis is a pike variant, often favored by Jedi guardsmen. -->
@@ -158,7 +144,6 @@ This is a pike variant, often favored by Jedi guardsmen.</SWSaber_SaberPike.desc
   <SWSaber_SaberPike.tools.lightsabertip.label>lightsaber-tip</SWSaber_SaberPike.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_SaberPike.tools.lightsaberedge.label>lightsaber-edge</SWSaber_SaberPike.tools.lightsaberedge.label>
-  
   <!-- EN: lightsaber (Yoda) -->
   <SWSaber_Yodasaber.label>lightsaber (Yoda)</SWSaber_Yodasaber.label>
   <!-- EN: An elegant weapon, from a more civilized age - or so it is claimed.\n A design based off the legendary Mandalorian Darksaber. -->
@@ -170,5 +155,4 @@ This is a pike variant, often favored by Jedi guardsmen.</SWSaber_SaberPike.desc
   <SWSaber_Yodasaber.tools.lightsabertip.label>lightsaber-tip</SWSaber_Yodasaber.tools.lightsabertip.label>
   <!-- EN: lightsaber-edge -->
   <SWSaber_Yodasaber.tools.lightsaberedge.label>lightsaber-edge</SWSaber_Yodasaber.tools.lightsaberedge.label>
-  
 </LanguageData>

@@ -62,7 +62,6 @@ public class SaberGlow : ThingComp
             return;
         }
 
-        //Log.Message($"Updating glower on {Wearer?.LabelCap ?? "NULL"}");
         glowerMap.glowGrid.DeRegisterGlower(glower);
         glowerMap.mapDrawer.MapMeshDirty(glowerPosition, MapMeshFlagDefOf.Things);
         glowerPosition = Wearer.Position;

@@ -6,4 +6,46 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="SWSaber/SWSaber.csproj" />
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Items/">
+    <File Path="../1.7/Defs/ThingDefs_Items/Items_Unfinished.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Items/PJ_Categories.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Items/PJ_Items_LSComponents.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Items/PJ_Items.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/">
+    <File Path="../1.7/Defs/Maneuvers.xml" />
+    <File Path="../1.7/Defs/Stats_Weapons_Melee.xml" />
+    <File Path="../1.7/Defs/ToolCapacity.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/PawnKindDefs_Test/">
+    <File Path="../1.7/Defs/PawnKindDefs_Test/PawnKindDefs_Test.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Slots/">
+    <File Path="../1.7/Defs/ThingDefs_Slots/PJ_Slots.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RecipeDefs/">
+    <File Path="../1.7/Defs/RecipeDefs/PJ_test_StoneCrystalSmelt.xml" />
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_LSComponents.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/CompDeflector_Jobs.xml" />
+    <File Path="../1.7/Defs/JobDefs/CompSlotLoadable_Jobs.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/CompActivatableEffect.xml" />
+    <File Path="../Languages/English/Keyed/CompSlotLoadable_Strings.xml" />
+    <File Path="../Languages/English/Keyed/SWSaber_English.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/SoundDefs_Lightsaber/">
+    <File Path="../1.7/Defs/SoundDefs_Lightsaber/Sounds_Lightsaber.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_WeaponMelee/">
+    <File Path="../1.7/Defs/ThingDefs_WeaponMelee/PJ_Lightsabers.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/DamageDefs/">
+    <File Path="../1.7/Defs/DamageDefs/PJ_SaberDamage.xml" />
+  </Folder>
 </Solution>
