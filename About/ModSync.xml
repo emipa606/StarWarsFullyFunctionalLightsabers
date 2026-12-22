@@ -2,7 +2,7 @@
 <ModSyncNinjaData>
   <ID>66fddc64-4505-4b2a-9719-1550a4911dd7</ID>
   <ModName>Star Wars - Fully Functional Lightsabers (Continued)</ModName>
-  <Version>1.6.1</Version>
+  <Version>1.6.2</Version>
   <SaveBreaking>False</SaveBreaking>
   <Host name="Github">
     <Owner>emipa606</Owner>
@@ -12,8 +12,3 @@
     <Branch>master</Branch>
   </Host>
 </ModSyncNinjaData>
-
-
-
-
-

@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: barab burn -->
   <PJ_BarabRads.label>barab burn</PJ_BarabRads.label>
   <!-- EN: radiation burns from a Barab enhanced lightsaber -->
@@ -11,7 +10,6 @@
   <PJ_BarabRads.injuryProps.destroyedLabel>Burned off</PJ_BarabRads.injuryProps.destroyedLabel>
   <!-- EN: burned out -->
   <PJ_BarabRads.injuryProps.destroyedOutLabel>burned out</PJ_BarabRads.injuryProps.destroyedOutLabel>
-  
   <!-- EN: firkrann shock burn -->
   <PJ_FirkZap.label>firkrann shock burn</PJ_FirkZap.label>
   <!-- EN: electrical burns from firkrann energy -->
@@ -22,7 +20,6 @@
   <PJ_FirkZap.injuryProps.destroyedLabel>Burned off</PJ_FirkZap.injuryProps.destroyedLabel>
   <!-- EN: burned out -->
   <PJ_FirkZap.injuryProps.destroyedOutLabel>burned out</PJ_FirkZap.injuryProps.destroyedOutLabel>
-  
   <!-- EN: energy burn -->
   <PJ_LightsaberEnergy.label>energy burn</PJ_LightsaberEnergy.label>
   <!-- EN: a severe burn from an energy-based weapon -->
@@ -33,12 +30,10 @@
   <PJ_LightsaberEnergy.injuryProps.destroyedLabel>Sliced off</PJ_LightsaberEnergy.injuryProps.destroyedLabel>
   <!-- EN: sliced out -->
   <PJ_LightsaberEnergy.injuryProps.destroyedOutLabel>sliced out</PJ_LightsaberEnergy.injuryProps.destroyedOutLabel>
-  
   <!-- EN: sonic fracture -->
   <PJ_SonicBoom.label>sonic fracture</PJ_SonicBoom.label>
   <!-- EN: SONIC-BOOOOOM!!! -->
   <PJ_SonicBoom.description>SONIC-BOOOOOM!!!</PJ_SonicBoom.description>
   <!-- EN: sonic microfracture -->
   <PJ_SonicBoom.comps.HediffComp_GetsPermanent.permanentLabel>sonic microfracture</PJ_SonicBoom.comps.HediffComp_GetsPermanent.permanentLabel>
-  
 </LanguageData>

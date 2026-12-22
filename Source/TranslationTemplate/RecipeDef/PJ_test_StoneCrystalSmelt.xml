@@ -1,53 +1,45 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: refine lightsaber crystal (azure) -->
   <PJ_MakeCrystal_Azure.label>refine lightsaber crystal (azure)</PJ_MakeCrystal_Azure.label>
   <!-- EN: Treats raw materials into synthetic saber crystals. -->
   <PJ_MakeCrystal_Azure.description>Treats raw materials into synthetic saber crystals.</PJ_MakeCrystal_Azure.description>
   <!-- EN: Refining crystals -->
   <PJ_MakeCrystal_Azure.jobString>Refining crystals</PJ_MakeCrystal_Azure.jobString>
-  
   <!-- EN: refine lightsaber crystal (blue) -->
   <PJ_MakeCrystal_blue.label>refine lightsaber crystal (blue)</PJ_MakeCrystal_blue.label>
   <!-- EN: Treats raw materials into synthetic saber crystals. -->
   <PJ_MakeCrystal_blue.description>Treats raw materials into synthetic saber crystals.</PJ_MakeCrystal_blue.description>
   <!-- EN: Refining crystals -->
   <PJ_MakeCrystal_blue.jobString>Refining crystals</PJ_MakeCrystal_blue.jobString>
-  
   <!-- EN: refine lightsaber crystal (cyan) -->
   <PJ_MakeCrystal_Cyan.label>refine lightsaber crystal (cyan)</PJ_MakeCrystal_Cyan.label>
   <!-- EN: Treats raw materials into synthetic saber crystals. -->
   <PJ_MakeCrystal_Cyan.description>Treats raw materials into synthetic saber crystals.</PJ_MakeCrystal_Cyan.description>
   <!-- EN: Refining crystals -->
   <PJ_MakeCrystal_Cyan.jobString>Refining crystals</PJ_MakeCrystal_Cyan.jobString>
-  
   <!-- EN: refine lightsaber crystal (green) -->
   <PJ_MakeCrystal_Green.label>refine lightsaber crystal (green)</PJ_MakeCrystal_Green.label>
   <!-- EN: Treats raw materials into synthetic saber crystals. -->
   <PJ_MakeCrystal_Green.description>Treats raw materials into synthetic saber crystals.</PJ_MakeCrystal_Green.description>
   <!-- EN: Refining crystals -->
   <PJ_MakeCrystal_Green.jobString>Refining crystals</PJ_MakeCrystal_Green.jobString>
-  
   <!-- EN: refine lightsaber crystal (purple) -->
   <PJ_MakeCrystal_purp.label>refine lightsaber crystal (purple)</PJ_MakeCrystal_purp.label>
   <!-- EN: Treats raw materials into synthetic saber crystals. -->
   <PJ_MakeCrystal_purp.description>Treats raw materials into synthetic saber crystals.</PJ_MakeCrystal_purp.description>
   <!-- EN: Refining crystals -->
   <PJ_MakeCrystal_purp.jobString>Refining crystals</PJ_MakeCrystal_purp.jobString>
-  
   <!-- EN: infuse synthetic crystal (red) -->
   <PJ_MakeCrystal_Red.label>infuse synthetic crystal (red)</PJ_MakeCrystal_Red.label>
   <!-- EN: Takes a lightsaber crystal and infuses it with the power of the dark side of the force. -->
   <PJ_MakeCrystal_Red.description>Takes a lightsaber crystal and infuses it with the power of the dark side of the force.</PJ_MakeCrystal_Red.description>
   <!-- EN: Infusing crystal -->
   <PJ_MakeCrystal_Red.jobString>Infusing crystal</PJ_MakeCrystal_Red.jobString>
-  
   <!-- EN: refine lightsaber crystal (yellow) -->
   <PJ_MakeCrystal_yellow.label>refine lightsaber crystal (yellow)</PJ_MakeCrystal_yellow.label>
   <!-- EN: Treats raw materials into synthetic saber crystals. -->
   <PJ_MakeCrystal_yellow.description>Treats raw materials into synthetic saber crystals.</PJ_MakeCrystal_yellow.description>
   <!-- EN: Refining crystals -->
   <PJ_MakeCrystal_yellow.jobString>Refining crystals</PJ_MakeCrystal_yellow.jobString>
-  
 </LanguageData>
