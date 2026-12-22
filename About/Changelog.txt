@@ -1,5 +1,9 @@
 # Changelog for StarWarsFullyFunctionalLightsabers
 
+1.6.3 - Fixed dependencies
+Used DeepL to update translations for German, ChineseSimplified, French, Japanese, Korean, Spanish, SpanishLatin
+
+
 1.6.2 - Last update of the AssetBundle version of the mod
 
 
