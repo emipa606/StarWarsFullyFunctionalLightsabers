@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <JobDef>
-    <defName>CastDeflectVerb</defName>
-    <driverClass>SWSaber.JobDriver_CastDeflectVerb</driverClass>
+    <defName>StarWars_WeaponCastDeflectVerb</defName>
+    <driverClass>StarWarsShared.Weapons.JobDriver_CastDeflectVerb</driverClass>
     <reportString>Deflecting</reportString>
     <alwaysShowWeapon>true</alwaysShowWeapon>
     <casualInterruptible>false</casualInterruptible>

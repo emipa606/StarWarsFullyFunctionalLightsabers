@@ -27,7 +27,7 @@
     </costList>
     <comps>
       <li Class="CompProperties_Glower">
-        <compClass>SWSaber.SaberGlow</compClass>
+        <compClass>StarWarsShared.Weapons.Lightsabers.SaberGlow</compClass>
         <glowRadius>0</glowRadius>
         <glowColor>(0, 0, 0, 0)</glowColor>
       </li>

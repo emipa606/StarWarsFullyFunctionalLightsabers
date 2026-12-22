@@ -21,6 +21,7 @@ internal class SWSaberMod : Mod
     public SWSaberMod(ModContentPack content) : base(content)
     {
         instance = this;
+        SaberRuntime.GlowEnabled = () => Settings.LightsabersGlowEffect;
         currentVersion = VersionFromManifest.GetVersionFromModMetaData(content.ModMetaData);
     }
 

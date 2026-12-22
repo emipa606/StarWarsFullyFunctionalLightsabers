@@ -111,6 +111,8 @@ Lightsaber Developers
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list]  | crystal weapons, deflecting weapons</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
+[/list]  | crystal weapons, deflecting weapons 
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3861111157][img]https://img.shields.io/github/v/release/emipa606/StarWarsFullyFunctionalLightsabers?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | crystal weapons, deflecting weapons</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
 </ModMetaData>

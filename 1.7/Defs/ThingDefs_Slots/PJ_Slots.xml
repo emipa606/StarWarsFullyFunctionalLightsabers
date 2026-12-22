@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef Class="SWSaber.SlotLoadableDef">
+  <ThingDef Class="StarWarsShared.Weapons.Lightsabers.SlotLoadableDef">
     <defName>PJ_KyberCrystalSlot</defName>
-    <thingClass>SWSaber.SlotLoadable</thingClass>
+    <thingClass>StarWarsShared.Weapons.Lightsabers.SlotLoadable</thingClass>
     <label>Crystal</label>
     <description>This lightsaber crystal slot gives the lightsaber its color among other effects.</description>
     <slottableThingDefs>

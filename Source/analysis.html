@@ -8,42 +8,23 @@
 </head>
 <body>
 <h1>Star Wars - Fully Functional Lightsabers (Continued) analysis</h1>
-<h2 id="recommendations">Recommendations</h2>
-<h3 id="improve-method-naming-consistency">1. <strong>Improve Method Naming Consistency</strong></h3>
-<ul>
-<li><strong>Title:</strong> Improve Method Naming Consistency for Clarity</li>
-<li><strong>Implementation Idea:</strong> Ensure method names are consistent with RimWorld naming conventions and are descriptive of their functionality. For example, <code>TryEmptySlot</code> could be renamed to <code>TryRemoveCrystalFromSlot</code> for better clarity.</li>
-<li><strong>Confidence:</strong> Medium</li>
-<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
-</ul>
-<h3 id="optimize-tryemptyslot-method">2. <strong>Optimize <code>TryEmptySlot</code> Method</strong></h3>
-<ul>
-<li><strong>Title:</strong> Optimize <code>TryEmptySlot</code> Method for Performance</li>
-<li><strong>Implementation Idea:</strong> Review the <code>TryEmptySlot</code> method to ensure it performs minimal operations and checks. If possible, reduce the number of conditions and loops to improve execution speed.</li>
-<li><strong>Confidence:</strong> High</li>
-<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
-</ul>
-<h3 id="ensure-proper-error-handling-in-activate-method">3. <strong>Ensure Proper Error Handling in <code>Activate</code> Method</strong></h3>
-<ul>
-<li><strong>Title:</strong> Ensure Proper Error Handling in <code>Activate</code> Method</li>
-<li><strong>Implementation Idea:</strong> Add try-catch blocks in the <code>Activate</code> method to handle any potential exceptions that could occur during activation. This will improve the reliability of the lightsaber activation feature.</li>
-<li><strong>Confidence:</strong> High</li>
-<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
-</ul>
-<h3 id="optimize-deflectionchance_infix-method">4. <strong>Optimize <code>DeflectionChance_InFix</code> Method</strong></h3>
-<ul>
-<li><strong>Title:</strong> Optimize <code>DeflectionChance_InFix</code> Method</li>
-<li><strong>Implementation Idea:</strong> Review the <code>DeflectionChance_InFix</code> method to ensure it is efficient and does not perform unnecessary calculations or checks. If possible, reduce the number of conditions and loops to improve execution speed.</li>
-<li><strong>Confidence:</strong> High</li>
-<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
-</ul>
-<h3 id="ensure-proper-initialization-in-compproperties_crystalslotloadable-constructor">5. <strong>Ensure Proper Initialization in <code>CompProperties_CrystalSlotLoadable</code> Constructor</strong></h3>
-<ul>
-<li><strong>Title:</strong> Ensure Proper Initialization in <code>CompProperties_CrystalSlotLoadable</code> Constructor</li>
-<li><strong>Implementation Idea:</strong> Review the <code>CompProperties_CrystalSlotLoadable</code> constructor to ensure all necessary properties are properly initialized. This will prevent potential null reference exceptions during runtime.</li>
-<li><strong>Confidence:</strong> Medium</li>
-<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
-</ul>
+<h1 id="recommendations-for-star-wars-fully-functional-lightsabers-continued">Recommendations for Star Wars - Fully Functional Lightsabers (Continued)</h1>
+<h2 id="title-ensure-swsabersettings-is-serializable">1. Title: Ensure <code>SWSaberSettings</code> is Serializable</h2>
+<p><strong>Implementation Idea:</strong> Verify that all fields in the <code>SWSaberSettings</code> class are marked with the <code>[NoTranslate]</code> attribute to ensure proper serialization.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h2 id="title-optimize-dosettingswindowcontents-method">2. Title: Optimize <code>DoSettingsWindowContents</code> Method</h2>
+<p><strong>Implementation Idea:</strong> Cache the result of expensive operations within the <code>DoSettingsWindowContents</code> method to avoid redundant computations on each draw call.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h2 id="title-check-for-null-references-in-jobdriver_castdeflectverb">3. Title: Check for Null References in <code>JobDriver_CastDeflectVerb</code></h2>
+<p><strong>Implementation Idea:</strong> Add null checks for critical objects within the <code>JobDriver_CastDeflectVerb</code> class to prevent potential runtime errors.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h2 id="title-update-settingscategory-method">4. Title: Update <code>SettingsCategory</code> Method</h2>
+<p><strong>Implementation Idea:</strong> Ensure that the <code>SettingsCategory</code> method returns a localized string to support multiple languages.
+<strong>Confidence:</strong> Low
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
 
 </body>
 </html>

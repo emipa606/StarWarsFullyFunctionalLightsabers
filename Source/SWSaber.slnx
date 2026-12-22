@@ -6,6 +6,7 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="SWSaber/SWSaber.csproj" />
+  <Project Path="../../StarWarsTheForce/Source/StarWarsShared/StarWarsShared.csproj" />
   <Folder Name="/XML/1.7/Defs/ThingDefs_Items/">
     <File Path="../1.7/Defs/ThingDefs_Items/Items_Unfinished.xml" />
     <File Path="../1.7/Defs/ThingDefs_Items/PJ_Categories.xml" />

@@ -6,8 +6,9 @@
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
     <DebugType>None</DebugType>
     <LangVersion>latest</LangVersion>
-  <FileVersion>1.7.0</FileVersion><GenerateDependencyFile>false</GenerateDependencyFile><AssemblyVersion>1.7</AssemblyVersion><Product>Star Wars - Fully Functional Lightsabers (Continued)</Product><Copyright>© Jecrell and Xen 2026 -                     GNU GENERAL PUBLIC LICENSE</Copyright><Nullable>warnings</Nullable></PropertyGroup>
+  <FileVersion>1.7.1</FileVersion><GenerateDependencyFile>false</GenerateDependencyFile><AssemblyVersion>1.7</AssemblyVersion><Product>Star Wars - Fully Functional Lightsabers (Continued)</Product><Copyright>© Jecrell and Xen 2026 -                     GNU GENERAL PUBLIC LICENSE</Copyright><Nullable>warnings</Nullable></PropertyGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\StarWarsTheForce\Source\StarWarsShared\StarWarsShared.csproj" />
     <PackageReference Include="Krafs.Rimworld.Ref">
       <Version>*</Version>
       <ExcludeAssets>runtime</ExcludeAssets>
@@ -19,4 +20,4 @@
     </PackageReference>
     <PackageReference Include="Mlie_Rimworld_VersionFromManifest" Version="*" />
   </ItemGroup>
-<Target Name="KillRimWorld" BeforeTargets="Clean;Build"><Exec Command="taskkill.exe /F /IM RimWorld.exe /T &gt;nul 2&gt;&amp;1" IgnoreExitCode="true" /></Target></Project>
+<Target Name="KillRimWorld" BeforeTargets="Clean;Build" Condition="'$(SkipKillRimWorld)' != 'true'"><Exec Command="taskkill.exe /F /IM RimWorld.exe /T &gt;nul 2&gt;&amp;1" IgnoreExitCode="true" /></Target></Project>
